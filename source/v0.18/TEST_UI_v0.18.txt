@@ -1,0 +1,40 @@
+TAP version 13
+# Subtest: status reflects observed patch, not a selected checkbox
+ok 1 - status reflects observed patch, not a selected checkbox
+  ---
+  duration_ms: 1.25759
+  type: 'test'
+  ...
+# Subtest: six visible dot elements and compact title control
+ok 2 - six visible dot elements and compact title control
+  ---
+  duration_ms: 0.87198
+  type: 'test'
+  ...
+# Subtest: collapse expands without game API calls; updates native layout
+ok 3 - collapse expands without game API calls; updates native layout
+  ---
+  duration_ms: 2.575939
+  type: 'test'
+  ...
+# Subtest: without pin, minimize retains taskbar behavior
+ok 4 - without pin, minimize retains taskbar behavior
+  ---
+  duration_ms: 0.3324
+  type: 'test'
+  ...
+# Subtest: saved compact mode restored on startup
+ok 5 - saved compact mode restored on startup
+  ---
+  duration_ms: 0.115083
+  type: 'test'
+  ...
+1..5
+# tests 5
+# suites 0
+# pass 5
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 97.789052

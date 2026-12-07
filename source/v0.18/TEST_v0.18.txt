@@ -1,0 +1,68 @@
+=== RUN   TestAdaptiveActualDLL
+--- PASS: TestAdaptiveActualDLL (0.16s)
+=== RUN   TestAdaptiveCalibrationAndRollback
+--- PASS: TestAdaptiveCalibrationAndRollback (0.01s)
+=== RUN   TestAlternateAndMixedRollback
+--- PASS: TestAlternateAndMixedRollback (0.00s)
+=== RUN   TestRosterAndBranch
+--- PASS: TestRosterAndBranch (0.00s)
+=== RUN   TestSoloCalibrationFallback
+--- PASS: TestSoloCalibrationFallback (0.00s)
+=== RUN   TestOrderTrace
+=== RUN   TestOrderTrace/Patch_6/7
+=== RUN   TestOrderTrace/Patch_8
+--- PASS: TestOrderTrace (0.00s)
+    --- PASS: TestOrderTrace/Patch_6/7 (0.00s)
+    --- PASS: TestOrderTrace/Patch_8 (0.00s)
+=== RUN   TestDistance
+--- PASS: TestDistance (0.00s)
+=== RUN   TestFullRangeWrappers
+=== RUN   TestFullRangeWrappers/Patch_6/7
+=== RUN   TestFullRangeWrappers/Patch_8
+--- PASS: TestFullRangeWrappers (0.29s)
+    --- PASS: TestFullRangeWrappers/Patch_6/7 (0.21s)
+    --- PASS: TestFullRangeWrappers/Patch_8 (0.08s)
+=== RUN   TestFullPointControlFlow
+--- PASS: TestFullPointControlFlow (0.00s)
+=== RUN   TestFullRangeWriteSizeRegression
+=== RUN   TestFullRangeWriteSizeRegression/Patch_6/7
+    full_test.go:115: legacy limit failed at write lengths [21 62]
+    full_test.go:127: apply and restore write lengths [21 62 21 62]
+=== RUN   TestFullRangeWriteSizeRegression/Patch_8
+    full_test.go:115: legacy limit failed at write lengths [21 62]
+    full_test.go:127: apply and restore write lengths [21 62 21 62]
+--- PASS: TestFullRangeWriteSizeRegression (0.00s)
+    --- PASS: TestFullRangeWriteSizeRegression/Patch_6/7 (0.00s)
+    --- PASS: TestFullRangeWriteSizeRegression/Patch_8 (0.00s)
+=== RUN   TestLoaderPayload
+--- PASS: TestLoaderPayload (0.00s)
+=== RUN   TestPatch
+=== RUN   TestPatch/Patch_6/7
+=== RUN   TestPatch/Patch_8
+--- PASS: TestPatch (0.00s)
+    --- PASS: TestPatch/Patch_6/7 (0.00s)
+    --- PASS: TestPatch/Patch_8 (0.00s)
+=== RUN   TestHash
+--- PASS: TestHash (0.00s)
+=== RUN   TestProcessCandidate
+--- PASS: TestProcessCandidate (0.00s)
+=== RUN   TestPair
+=== RUN   TestPair/Patch_6/7
+=== RUN   TestPair/Patch_8
+--- PASS: TestPair (0.00s)
+    --- PASS: TestPair/Patch_6/7 (0.00s)
+    --- PASS: TestPair/Patch_8 (0.00s)
+=== RUN   TestActualDLL
+--- PASS: TestActualDLL (0.18s)
+=== RUN   TestTelemetryDLL
+--- PASS: TestTelemetryDLL (0.07s)
+=== RUN   TestDistanceProbe
+--- PASS: TestDistanceProbe (0.00s)
+=== RUN   TestServerProbe
+--- PASS: TestServerProbe (0.00s)
+=== RUN   TestV12Planning
+--- PASS: TestV12Planning (0.00s)
+=== RUN   TestV12ExtendedDLL
+--- PASS: TestV12ExtendedDLL (0.17s)
+PASS
+ok  	pcm26racemod	0.891s
