@@ -6,4 +6,4 @@ Beta v0.18. Настраиваемая ранняя активация кома�
 
 Source and build scripts: [source/v0.18](source/v0.18).
 
-[Releases](../../releases) | [Project website](https://difrednitokin-dotcom.github.io/nitokin-pcm26/)
+[Releases](../../releases) | [Project website](https://nitokin-pcm26.pages.dev/)
